@@ -1,0 +1,10 @@
+Rust is a systems programming language.
+Rust focuses on safety and performance.
+The Rust compiler catches errors at compile time.
+Memory safety is a key feature of Rust.
+Rust has no garbage collector but manages memory safely.
+Learning Rust takes time but is very rewarding.
+Many developers love Rust for its speed and safety.
+Rust is used in browsers, games, and operating systems.
+The Rust community is friendly and helpful.
+Rust continues to grow in popularity each year.
